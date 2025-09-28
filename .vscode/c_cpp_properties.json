@@ -10,7 +10,10 @@
                 "UNICODE",
                 "_UNICODE"
             ],
-            "compilerPath": "C:\\Users\\belva\\.vscode"
+            "compilerPath": "C:\\Users\\belva\\OneDrive\\Documents\\GitHub\\CS3503-Assignment2",
+            "compilerArgs": [
+                "C:\\Users\\belva\\OneDrive\\Documents\\GitHub\\CS3503-Assignment2"
+            ]
         },
         {
             "name": "main2.c",
